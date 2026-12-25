@@ -257,6 +257,15 @@ button.primary:hover, .btn.primary:hover { filter: brightness(1.06); }
 .resource { display: grid; gap: 4px; }
 .resource b { font-size: 15px; }
 .resource span { color: var(--muted); font-size: 13px; }
+.week h4 { margin: 14px 0 6px; font-size: 14px; color: var(--muted); }
+.watch {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+  padding: 10px 12px; margin: 8px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--bg);
+}
+.watch b { display: block; font-size: 15px; }
+.watch span { color: var(--muted); font-size: 13px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; }
+.links .btn { padding: 4px 10px; font-size: 13px; }
 .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
 .search {
   width: 100%;
@@ -364,7 +373,7 @@ const phases = [
       "استخدام branches وcommits وmerge",
       "رفع 3 مشاريع صغيرة إلى GitHub"
     ],
-    resources: [1,2,3,12,18,19,27]
+    resources: [46, 47, 9, 12]
   },
   {
     id: 2, title: "HTML وCSS", duration: "3 أسابيع", hours: "30-45 ساعة",
@@ -397,7 +406,7 @@ const phases = [
       "لوحة متجاوبة",
       "نسخة عربية RTL كاملة"
     ],
-    resources: [1,4,5,13,20,28,29]
+    resources: [13, 44, 48, 49, 53, 54, 39]
   },
   {
     id: 3, title: "JavaScript", duration: "4 أسابيع", hours: "40-60 ساعة",
@@ -436,7 +445,7 @@ const phases = [
       "تطبيق يجلب بيانات من API",
       "لوحة JSON مع بحث وتصفية"
     ],
-    resources: [1,6,7,8,14,21,30,31]
+    resources: [14, 31, 7, 6]
   },
   {
     id: 4, title: "HTTP وأساسيات الويب", duration: "أسبوع واحد", hours: "10-15 ساعة",
@@ -458,7 +467,7 @@ const phases = [
       "كتابة عقد REST لمشروع",
       "تجربة GET وPOST وPUT وDELETE"
     ],
-    resources: [9,15,22,32]
+    resources: [15, 55]
   },
   {
     id: 5, title: "Dart", duration: "أسبوعان", hours: "20-30 ساعة",
@@ -485,7 +494,7 @@ const phases = [
       "استهلاك API من Dart",
       "اختبارات وحدة أساسية"
     ],
-    resources: [10,16,23,33,34]
+    resources: [34]
   },
   {
     id: 6, title: "أساسيات Flutter", duration: "4 أسابيع", hours: "40-60 ساعة",
@@ -524,7 +533,7 @@ const phases = [
       "تطبيق ملاحظات",
       "متجر صغير متعدد الصفحات"
     ],
-    resources: [10,16,17,23,24,33]
+    resources: [33, 35]
   },
   {
     id: 7, title: "Flutter للإنتاج", duration: "4 أسابيع", hours: "40-60 ساعة",
@@ -563,7 +572,7 @@ const phases = [
       "تخزين بدون إنترنت",
       "اختبارات وهيكل منظم"
     ],
-    resources: [10,16,17,23,24,35]
+    resources: [35]
   },
   {
     id: 8, title: "SQL وقواعد البيانات", duration: "أسبوعان", hours: "20-30 ساعة",
@@ -590,7 +599,7 @@ const phases = [
       "ERD لنظام مدرسة",
       "migrations وبيانات تجريبية"
     ],
-    resources: [11,18,25,36,37]
+    resources: [45, 36, 37]
   },
   {
     id: 9, title: "Node.js وExpress", duration: "4 أسابيع", hours: "40-60 ساعة",
@@ -620,7 +629,7 @@ const phases = [
         "وحّد شكل الاستجابة: data وerror.",
         "اكتب توثيقاً قصيراً لكل مسار.",
         "أضف بيانات تجريبية لإعادة التشغيل بسهولة.",
-        "لا تنتقل وفي المسارات مسارات succeess بلا اختبار."
+        "لا تنتقل وفي الـAPI مسار لم تختبره."
       ]}
     ],
     tasks: [
@@ -629,7 +638,7 @@ const phases = [
       "رفع صورة",
       "ترقيم وتصفية وتحقق"
     ],
-    resources: [8,11,14,26,31,38]
+    resources: [38, 41, 56]
   },
   {
     id: 10, title: "Backend أعمق", duration: "3 أسابيع", hours: "30-45 ساعة",
@@ -662,7 +671,7 @@ const phases = [
       "حد لمعدل الطلبات",
       "اختبارات تكامل"
     ],
-    resources: [8,11,26,32,38]
+    resources: [41, 51]
   },
   {
     id: 11, title: "ربط Full-Stack", duration: "3 أسابيع", hours: "30-45 ساعة",
@@ -695,7 +704,7 @@ const phases = [
       "CRUD من الجوال",
       "مسارات مشرف"
     ],
-    resources: [10,16,17,23,26,35]
+    resources: [35, 15]
   },
   {
     id: 12, title: "النشر والمعرض", duration: "أسبوعان", hours: "20-30 ساعة",
@@ -722,7 +731,7 @@ const phases = [
       "إصدار أندرويد",
       "README احترافي ومعرض"
     ],
-    resources: [1,9,19,27,39]
+    resources: [52, 51, 35]
   }
 ];
 
@@ -779,7 +788,7 @@ const projects = [
 
 const resources = [
   { id: 1, title: "أكاديمية الزيرو", type: "مسار", topic: "ويب", url: "https://elzero.org/", blurb: "أقوى مسار عربي مجاني لـ HTML وCSS وJavaScript وGit من الصفر." },
-  { id: 2, title: "قناة Elzero Web School", type: "قناة", topic: "ويب", url: "https://www.youtube.com/@ElzeroWebSchool", blurb: "الدورات كاملة على يوتيوب مع تمارين بعد كل مرحلة." },
+  { id: 2, title: "قناة Elzero Web School", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@ElzeroWebSchool", blurb: "الدورات كاملة على يوتيوب مع تمارين بعد كل مرحلة." },
   { id: 3, title: "أكاديمية حسوب", type: "منصة", topic: "أساسيات", url: "https://academy.hsoub.com/", blurb: "مقالات ودورات وكتب عربية مرتبة. ابدأ بالمجاني ثم قرر." },
   { id: 4, title: "تعلم البرمجة في حسوب", type: "دليل", topic: "أساسيات", url: "https://academy.hsoub.com/learn-programming/", blurb: "خريطة مجالات البرمجة بالعربية مع روابط الكتب والموسوعة." },
   { id: 5, title: "موسوعة حسوب", type: "توثيق", topic: "ويب", url: "https://wiki.hsoub.com/", blurb: "توثيق عربي لـ HTML وCSS وJavaScript وGit وNode وغيرها." },
@@ -790,26 +799,25 @@ const resources = [
   { id: 10, title: "هرمش", type: "موقع", topic: "أساسيات", url: "https://harmash.com/", blurb: "شروحات عربية مبسطة للغات وقواعد البيانات والشبكات." },
   { id: 11, title: "مهارة تك", type: "منصة", topic: "أساسيات", url: "https://maharatech.gov.eg/", blurb: "دورات مصرية مجانية في البرمجة وقواعد البيانات والشبكات." },
   { id: 12, title: "حسوب I/O", type: "مجتمع", topic: "أساسيات", url: "https://io.hsoub.com/", blurb: "اسأل بالعربية عندما تعلق. اقرأ الأسئلة المجابة أولاً." },
-  { id: 13, title: "هرمش HTML", type: "دورة", topic: "ويب", url: "https://harmash.com/html", blurb: "HTML من الصفر بالعربية مع أمثلة قصيرة." },
-  { id: 14, title: "هرمش JavaScript", type: "دورة", topic: "جافاسكربت", url: "https://harmash.com/javascript", blurb: "أساسيات اللغة قبل أي إطار عمل." },
-  { id: 15, title: "توثيق HTTP في الموسوعة", type: "توثيق", topic: "ويب", url: "https://wiki.hsoub.com/HTTP", blurb: "مرجع عربي لطرق الطلب ورؤوسه عندما تنسى المعنى." },
-  { id: 16, title: "Programming Advices", type: "قناة", topic: "أساسيات", url: "https://www.youtube.com/@ProgrammingAdvices", blurb: "تأسيس هندسي بالعربية: منطق، قواعد بيانات، ومسارات طويلة." },
+  { id: 13, title: "هرمش HTML", type: "دورة", topic: "ويب", url: "https://harmash.com/tutorials/html", blurb: "HTML من الصفر بالعربية مع أمثلة قصيرة." },
+  { id: 14, title: "هرمش JavaScript", type: "دورة", topic: "جافاسكربت", url: "https://harmash.com/tutorials/javascript", blurb: "أساسيات اللغة قبل أي إطار عمل." },
+  { id: 15, title: "توثيق HTTP في MDN", type: "رسمي", topic: "ويب", url: "https://developer.mozilla.org/en-US/docs/Web/HTTP", blurb: "مرجع إنجليزي لطرق الطلب ورموز الحالة. لم أجد بديلاً عربياً يعمل." },
+  { id: 16, title: "Programming Advices", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@ProgrammingAdvices", blurb: "تأسيس هندسي بالعربية: منطق، قواعد بيانات، ومسارات طويلة." },
   { id: 17, title: "موقع Programming Advices", type: "منصة", topic: "أساسيات", url: "https://programmingadvices.com/", blurb: "تنظيم الدورات والمسارات النصية بجانب القناة." },
-  { id: 18, title: "The New Baghdad", type: "قناة", topic: "فلاتر", url: "https://www.youtube.com/@TheNewBaghdad", blurb: "شروحات عربية متنوعة وفيها مسار Flutter عملي." },
-  { id: 19, title: "Hassouna Academy", type: "قناة", topic: "أساسيات", url: "https://www.youtube.com/@HassounaAcademy", blurb: "دورات طويلة بعدة لغات وأدوات. مفيدة للمراجعة." },
-  { id: 20, title: "قناة أكاديمية حسوب", type: "قناة", topic: "ويب", url: "https://www.youtube.com/@HsoubAcademy", blurb: "مقاطع قصيرة ومسارات مكملة لمقالات الأكاديمية." },
-  { id: 21, title: "Codezilla", type: "قناة", topic: "جافاسكربت", url: "https://www.youtube.com/@codezilla", blurb: "مشاريع ويب عملية بالعربية بعد الأساسيات." },
-  { id: 22, title: "عبد الرحمن جمال", type: "قناة", topic: "ويب", url: "https://www.youtube.com/@AbdelrahmanGamal", blurb: "شروحات واجهات وأدوات ويب بأسلوب مباشر." },
-  { id: 23, title: "Wael Abo Hamza", type: "قناة", topic: "فلاتر", url: "https://www.youtube.com/@WaelAboHamza", blurb: "Dart وFlutter بالعربية مع تطبيقات عملية." },
-  { id: 24, title: "Tarmeez Academy", type: "قناة", topic: "فلاتر", url: "https://www.youtube.com/@TarmeezAcademy", blurb: "مسارات جوال وباك إند بالعربية، مناسبة بعد الأساسيات." },
-  { id: 25, title: "أكاديمية طرميز", type: "منصة", topic: "فلاتر", url: "https://tarmeezacademy.com/", blurb: "موقع القناة لتنظيم الدورات والتسجيل." },
-  { id: 26, title: "Flutter Challenges", type: "قناة", topic: "فلاتر", url: "https://www.youtube.com/@abdosobhyflutter", blurb: "واجهات وتحديات Flutter ترفع ذوق التنفيذ." },
-  { id: 27, title: "Unique Coderz Academy", type: "قناة", topic: "ويب", url: "https://www.youtube.com/@UniqueCoderzAcademy", blurb: "مشاريع ويب كاملة بالعربية للمراجعة بعد الدرس." },
-  { id: 28, title: "Muhammed Essa", type: "قناة", topic: "أساسيات", url: "https://www.youtube.com/@MuhammedEssa", blurb: "مكتبة ضخمة: لغات، أدوات، ومفاهيم متنوعة." },
-  { id: 29, title: "EraaSoft", type: "قناة", topic: "باك إند", url: "https://www.youtube.com/@EraaSoft", blurb: "مسارات خلفية وقواعد بيانات بأسلوب أكاديمي عربي." },
+  { id: 18, title: "The New Baghdad", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@TheNewBaghdad", blurb: "شروحات عربية متنوعة وفيها مسار Flutter عملي." },
+  { id: 19, title: "Hassouna Academy", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@HassounaAcademy", blurb: "دورات طويلة بعدة لغات وأدوات. مفيدة للمراجعة." },
+  { id: 20, title: "قناة أكاديمية حسوب", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@HsoubAcademy", blurb: "مقاطع قصيرة ومسارات مكملة لمقالات الأكاديمية." },
+  { id: 21, title: "Codezilla", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@codezilla", blurb: "مشاريع ويب عملية بالعربية بعد الأساسيات." },
+  { id: 22, title: "عبد الرحمن جمال", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@AbdelrahmanGamal", blurb: "شروحات واجهات وأدوات ويب بأسلوب مباشر." },
+  { id: 23, title: "Wael Abo Hamza", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@WaelabohamzaFlutter", blurb: "Dart وFlutter بالعربية مع تطبيقات عملية." },
+  { id: 24, title: "أكاديمية ترميز", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@tarmeez", blurb: "كورسات JavaScript وReact وشروحات مفاهيم الويب بالعربية." },
+  { id: 25, title: "موقع أكاديمية ترميز", type: "منصة", topic: "فلاتر", url: "https://tarmeezacademy.com/", blurb: "موقع القناة لتنظيم الدورات والتسجيل." },
+  { id: 26, title: "Flutter Challenges", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@abdosobhyflutter", blurb: "واجهات وتحديات Flutter ترفع ذوق التنفيذ." },
+  { id: 27, title: "Unique Coderz Academy", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@UniqueCoderzAcademy", blurb: "مشاريع ويب كاملة بالعربية للمراجعة بعد الدرس." },
+  { id: 28, title: "Muhammed Essa", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@MuhammedEssa", blurb: "مكتبة ضخمة: لغات، أدوات، ومفاهيم متنوعة." },
+  { id: 29, title: "EraaSoft", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@EraaSoft", blurb: "مسارات خلفية وقواعد بيانات بأسلوب أكاديمي عربي." },
   { id: 30, title: "كتاب HTML5 من حسوب", type: "كتاب", topic: "ويب", url: "https://harmash.com/books/hsoub-dive-into-html5", blurb: "مرجع عربي أعمق من دورة المبتدئ عندما تحتاج تفاصيل." },
   { id: 31, title: "توثيق JavaScript في الموسوعة", type: "توثيق", topic: "جافاسكربت", url: "https://wiki.hsoub.com/JavaScript", blurb: "ارجع هنا بدل حفظ كل دالة من الفيديو." },
-  { id: 32, title: "توثيق Node.js في الموسوعة", type: "توثيق", topic: "باك إند", url: "https://wiki.hsoub.com/Node.js", blurb: "مرجع عربي لمسارات الخادم والوحدات." },
   { id: 33, title: "Flutter Learning Pathway", type: "رسمي", topic: "فلاتر", url: "https://docs.flutter.dev/learn/pathway", blurb: "المسار الرسمي بعد أن تفهم Dart. بالإنجليزية الواضحة." },
   { id: 34, title: "Dart Learn", type: "رسمي", topic: "فلاتر", url: "https://dart.dev/learn", blurb: "المصدر الأول لقواعد اللغة. اقرأه بجانب أي شرح عربي." },
   { id: 35, title: "Flutter Docs", type: "رسمي", topic: "فلاتر", url: "https://docs.flutter.dev/", blurb: "كل ويدجت له صفحة. اعتد فتح التوثيق لا الفيديو أولاً." },
@@ -819,16 +827,126 @@ const resources = [
   { id: 39, title: "MDN Learn", type: "رسمي", topic: "ويب", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development", blurb: "أفضل منهج ويب مجاني عالمياً. استخدمه مع الزيرو." },
   { id: 40, title: "MDN Curriculum", type: "رسمي", topic: "ويب", url: "https://developer.mozilla.org/en-US/curriculum/", blurb: "قائمة مهارات مرتبة إذا أحببت منهجاً إنجليزياً صارماً." },
   { id: 41, title: "Express.js", type: "رسمي", topic: "باك إند", url: "https://expressjs.com/", blurb: "توثيق الإطار الذي ستبني عليه الـAPI." },
-  { id: 42, title: "Fares Hamam", type: "قناة", topic: "فلاتر", url: "https://www.youtube.com/@FaresHamam", blurb: "واجهات Flutter وشرح عملي للشاشات والحركة." },
-  { id: 43, title: "Nour Homsi", type: "قناة", topic: "أساسيات", url: "https://www.youtube.com/@NourHomsi", blurb: "مفاهيم برمجة وويب بأسلوب هادئ للمراجعة." },
-  { id: 44, title: "هرمش CSS", type: "دورة", topic: "ويب", url: "https://harmash.com/css", blurb: "خصائص التخطيط والتنسيق بالعربية قبل أي إطار." },
-  { id: 45, title: "هرمش SQL", type: "دورة", topic: "قواعد بيانات", url: "https://harmash.com/sql", blurb: "الاستعلامات والعلاقات من الصفر بالعربية." },
-  { id: 46, title: "هرمش Git", type: "دورة", topic: "أدوات", url: "https://harmash.com/git", blurb: "أوامر Git الأساسية عندما تريد نصاً بدل الفيديو." },
-  { id: 47, title: "توثيق Git في الموسوعة", type: "توثيق", topic: "أدوات", url: "https://wiki.hsoub.com/Git", blurb: "مرجع عربي للأوامر اليومية." },
+  { id: 42, title: "Fares Hamam", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@FaresHamam", blurb: "واجهات Flutter وشرح عملي للشاشات والحركة." },
+  { id: 43, title: "Nour Homsi", type: "قناة", topic: "قنوات عامة", url: "https://www.youtube.com/@NourHomsi", blurb: "مفاهيم برمجة وويب بأسلوب هادئ للمراجعة." },
+  { id: 44, title: "هرمش CSS", type: "دورة", topic: "ويب", url: "https://harmash.com/tutorials/css", blurb: "خصائص التخطيط والتنسيق بالعربية قبل أي إطار." },
+  { id: 45, title: "هرمش SQL", type: "دورة", topic: "قواعد بيانات", url: "https://harmash.com/tutorials/sql", blurb: "الاستعلامات والعلاقات من الصفر بالعربية." },
+  { id: 46, title: "هرمش Git", type: "دورة", topic: "أدوات", url: "https://harmash.com/tutorials/git", blurb: "أوامر Git الأساسية عندما تريد نصاً بدل الفيديو." },
+  { id: 47, title: "مقالات Git في أكاديمية حسوب", type: "دليل", topic: "أدوات", url: "https://academy.hsoub.com/programming/workflow/git/", blurb: "مقالات عربية عن Git وسير العمل." },
   { id: 48, title: "توثيق HTML في الموسوعة", type: "توثيق", topic: "ويب", url: "https://wiki.hsoub.com/HTML", blurb: "افتحه بجانب أي فيديو HTML." },
   { id: 49, title: "توثيق CSS في الموسوعة", type: "توثيق", topic: "ويب", url: "https://wiki.hsoub.com/CSS", blurb: "خصائص التخطيط عندما تنسى الاسم الدقيق." },
-  { id: 50, title: "قناة Flutter الرسمية", type: "رسمي", topic: "فلاتر", url: "https://www.youtube.com/@FlutterDev", blurb: "تحديثات وورش قصيرة بعد أن تتجاوز الأساسيات." }
+  { id: 50, title: "قناة Flutter الرسمية", type: "رسمي", topic: "فلاتر", url: "https://www.youtube.com/@FlutterDev", blurb: "تحديثات وورش قصيرة بعد أن تتجاوز الأساسيات." },
+  { id: 51, title: "OWASP Top 10", type: "رسمي", topic: "باك إند", url: "https://owasp.org/www-project-top-ten/", blurb: "أشهر ثغرات الويب. راجع مشروعك عليها قبل النشر." },
+  { id: 52, title: "نشر Flutter على أندرويد", type: "رسمي", topic: "نشر", url: "https://docs.flutter.dev/deployment/android", blurb: "خطوات التوقيع والبناء من المصدر." },
+  { id: 53, title: "Flexbox Froggy", type: "تدريب", topic: "ويب", url: "https://flexboxfroggy.com/", blurb: "لعبة قصيرة لتثبيت Flexbox." },
+  { id: 54, title: "Grid Garden", type: "تدريب", topic: "ويب", url: "https://cssgridgarden.com/", blurb: "لعبة قصيرة لتثبيت Grid." },
+  { id: 55, title: "JSONPlaceholder", type: "تدريب", topic: "ويب", url: "https://jsonplaceholder.typicode.com/", blurb: "API مجاني تجرب عليه GET وPOST وPUT وDELETE." },
+  { id: 56, title: "Sequelize", type: "رسمي", topic: "باك إند", url: "https://sequelize.org/", blurb: "التوثيق الحالي. الكورس العربي على إصدار أقدم." }
 ];
+
+// كل رابط هنا فُتح وتم التحقق منه بتاريخ 2026-12-25. min بالدقائق، وyear سنة نشر أول درس.
+const courses = {
+  pre: {"title": "ما قبل تعلم البرمجة", "topic": "أساسيات", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAx8xKvAXpb6f0Urj98Xo7zg", "n": 10, "min": 78, "year": 2022, "blurb": "مدخل نظري قصير: ما هي البرمجة والمتغيرات والدوال."},
+  cli: {"title": "سطر الأوامر Command Line", "topic": "أدوات", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAxzNO8ixW83Sf8FnLy_MkUT", "n": 8, "min": 68, "year": 2019, "blurb": "التنقل بين المجلدات وإدارة الملفات من الطرفية."},
+  cpp: {"title": "أساسيات البرمجة بلغة ++C", "topic": "أساسيات", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS", "n": 78, "min": 678, "year": 2022, "blurb": "متغيرات وشروط وحلقات ودوال. اللغة هنا وسيلة لتعلم التفكير."},
+  algo: {"title": "الخوارزميات وحل المشاكل - المستوى 1", "topic": "أساسيات", "ch": "Programming Advices", "chUrl": "https://www.youtube.com/@ProgrammingAdvices", "url": "https://www.youtube.com/playlist?list=PL3X--QIIK-OEUIwbQU79V76RHelBUQKiz", "n": 49, "min": 233, "year": 2022, "blurb": "قرابة 50 مسألة. حلّها بنفسك قبل فتح الدرس."},
+  cs50: {"title": "شرح CS50 بالعربي", "topic": "أساسيات", "ch": "Abdelrahman Gamal", "chUrl": "https://www.youtube.com/@AbdelrahmanGamal", "url": "https://www.youtube.com/playlist?list=PLknwEmKsW8OvsdJ64v5YljHNtt100kN6w", "n": 82, "min": 1179, "year": 2022, "blurb": "شرح عربي لمنهج هارفارد. أطول وأعمق."},
+  oop: {"title": "البرمجة كائنية التوجه OOP", "topic": "أساسيات", "ch": "Codezilla", "chUrl": "https://www.youtube.com/@Codezilla", "url": "https://www.youtube.com/playlist?list=PLuXY3ddo_8nzUrgCyaX_WEIJljx_We-c1", "n": 8, "min": 433, "year": 2020, "blurb": "الدروس 1 إلى 4 تشرح المفهوم. الباقي أمثلة بايثون."},
+  git: {"title": "Git وGitHub", "topic": "أدوات", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF", "n": 20, "min": 150, "year": 2019, "blurb": "من أول commit حتى الفروع والدمج وPull Request."},
+  html: {"title": "HTML كامل", "topic": "ويب", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAw_t_XWUFbBX-c9MafPk9ji", "n": 37, "min": 253, "year": 2021, "blurb": "كل الوسوم والنماذج وأساسيات إمكانية الوصول."},
+  css: {"title": "CSS كامل", "topic": "ويب", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAzjsz06gkzlSrlev53MGIKe", "n": 88, "min": 689, "year": 2021, "blurb": "صندوق العناصر ثم Flexbox وGrid والحركة والتجاوب."},
+  tpl1: {"title": "تطبيق: القالب الأول HTML وCSS", "topic": "ويب", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAzHSjcR-HnW9tnxyuye8KbF", "n": 14, "min": 120, "year": 2021, "blurb": "أول تطبيق عملي كامل، وينتهي بالرفع على GitHub."},
+  tpl3: {"title": "تطبيق: القالب الثالث HTML وCSS", "topic": "ويب", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAxuCSp2_-9LurPqRVwketnc", "n": 33, "min": 290, "year": 2021, "blurb": "قالب كبير، والدرس الأخير يحوّله إلى RTL."},
+  js: {"title": "JavaScript كامل", "topic": "جافاسكربت", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAx3kiplQR_oeDqLDBUDYwVv", "n": 188, "min": 1163, "year": 2021, "blurb": "المرجع الأساسي للمرحلة. 188 درساً قصيراً."},
+  crud: {"title": "مشروع إدارة منتجات CRUD", "topic": "جافاسكربت", "ch": "Abdelrahman Gamal", "chUrl": "https://www.youtube.com/@AbdelrahmanGamal", "url": "https://www.youtube.com/playlist?list=PLknwEmKsW8Os2kzf3qjR34Z5FS8-pDoLN", "n": 13, "min": 136, "year": 2022, "blurb": "إضافة وتعديل وحذف وبحث من غير مكتبات."},
+  jstar: {"title": "JavaScript شامل - ترميز", "topic": "جافاسكربت", "ch": "أكاديمية ترميز", "chUrl": "https://www.youtube.com/@tarmeez", "url": "https://www.youtube.com/playlist?list=PLYyqC4bNbCIeLEjcSPO61bsGPKEvYceb0", "n": 99, "min": 1238, "year": 2022, "blurb": "بديل كامل إذا لم يناسبك أسلوب الزيرو."},
+  jsch: {"title": "تحدي 100 مسألة JavaScript", "topic": "جافاسكربت", "ch": "Codeophrenia", "chUrl": "https://www.youtube.com/@codeophrenia", "url": "https://www.youtube.com/playlist?list=PL3iticg1TvA-jMsFwDgdb6Cy_L__qL56H", "n": 102, "min": 696, "year": 2022, "blurb": "تمرين يومي قصير بعد أن تنهي الأساسيات."},
+  net: {"title": "كيف يعمل الإنترنت", "topic": "ويب", "ch": "OctuCode", "chUrl": "https://www.youtube.com/@OctuCode", "url": "https://www.youtube.com/watch?v=jN3Rx3VyvdU", "n": 1, "min": 11, "year": 2023, "blurb": "مدخل سريع قبل الدخول في التفاصيل."},
+  dns: {"title": "ما هو DNS", "topic": "ويب", "ch": "أكاديمية حسوب", "chUrl": "https://www.youtube.com/@HsoubAcademy", "url": "https://www.youtube.com/watch?v=Bb9Cs0mJed8", "n": 1, "min": 9, "year": 2023, "blurb": "كيف يتحول اسم الموقع إلى عنوان."},
+  http: {"title": "بروتوكول HTTP", "topic": "ويب", "ch": "Egy Omar", "chUrl": "https://www.youtube.com/@egyomar", "url": "https://www.youtube.com/watch?v=T-maA5iIoLc", "n": 1, "min": 51, "year": 2024, "blurb": "درس واحد مركّز عن بروتوكول HTTP."},
+  dev: {"title": "أدوات المطور DevTools", "topic": "أدوات", "ch": "أكاديمية حسوب", "chUrl": "https://www.youtube.com/@HsoubAcademy", "url": "https://www.youtube.com/watch?v=jhDFmUC0xG4", "n": 1, "min": 23, "year": 2017, "blurb": "فيديو قديم: شكل المتصفح تغيّر والفكرة نفسها."},
+  rest: {"title": "ما هو REST API", "topic": "ويب", "ch": "Fullstack Yazan", "chUrl": "https://www.youtube.com/@FullstackYazan", "url": "https://www.youtube.com/watch?v=dnlhnAI2Gi4", "n": 1, "min": 12, "year": 2025, "blurb": "المفهوم قبل أن تكتب عقد الـAPI."},
+  cors: {"title": "ما هو CORS", "topic": "ويب", "ch": "أكاديمية ترميز", "chUrl": "https://www.youtube.com/@tarmeez", "url": "https://www.youtube.com/watch?v=0t4xGM1IMgo", "n": 1, "min": 18, "year": 2024, "blurb": "لماذا يمنع المتصفح طلبك وكيف تفهم الخطأ."},
+  post: {"title": "تجربة الـAPI بـ Postman", "topic": "أدوات", "ch": "Conan School", "chUrl": "https://www.youtube.com/@ConanSchool", "url": "https://www.youtube.com/playlist?list=PLbw0NwfOlr_xCz2JYvjTPp_JcpWXLBRpa", "n": 7, "min": 45, "year": 2020, "blurb": "سبعة دروس: طلبات ومتغيرات ومجموعات."},
+  dart: {"title": "Dart من الصفر", "topic": "فلاتر", "ch": "Wael abo hamza", "chUrl": "https://www.youtube.com/@WaelabohamzaFlutter", "url": "https://www.youtube.com/playlist?list=PL93xoMrxRJIutlMCImcV3CYMmjS0MmlWL", "n": 81, "min": 837, "year": 2023, "blurb": "المرجع الأساسي للغة قبل Flutter."},
+  dart2: {"title": "Dart من الصفر - OctuCode", "topic": "فلاتر", "ch": "OctuCode", "chUrl": "https://www.youtube.com/@OctuCode", "url": "https://www.youtube.com/playlist?list=PLoP3S2S1qTfCe3hI4f-spGxg2kHOig33Z", "n": 22, "min": 164, "year": 2024, "blurb": "بديل أقصر."},
+  dartoop: {"title": "OOP بلغة Dart", "topic": "فلاتر", "ch": "Usama Elgendy", "chUrl": "https://www.youtube.com/@usamaaelgendy", "url": "https://www.youtube.com/playlist?list=PLV1fXIAyjeuZjLghr9X4NcpnOvhAmtTZq", "n": 15, "min": 204, "year": 2025, "blurb": "راجعه إذا بقيت الكلاسات غير واضحة."},
+  fl: {"title": "Flutter من الصفر", "topic": "فلاتر", "ch": "Wael abo hamza", "chUrl": "https://www.youtube.com/@WaelabohamzaFlutter", "url": "https://www.youtube.com/playlist?list=PL93xoMrxRJIvtIXjAiX15wcyNv-LOWZa9", "n": 69, "min": 751, "year": 2023, "blurb": "واجهات ونماذج وتنقل وواجهة متجر وطلبات HTTP."},
+  fl2: {"title": "Flutter للمبتدئين - عمار الخطيب", "topic": "فلاتر", "ch": "Ammar Alkhatib", "chUrl": "https://www.youtube.com/@AmmarAlkhatib", "url": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ", "n": 117, "min": 1259, "year": 2020, "blurb": "بديل قائم على بناء تطبيقات. بعض أدواته أقدم."},
+  sqf: {"title": "sqflite: تطبيق ملاحظات محلي", "topic": "فلاتر", "ch": "Wael abo hamza", "chUrl": "https://www.youtube.com/@WaelabohamzaFlutter", "url": "https://www.youtube.com/playlist?list=PL93xoMrxRJIvPg3nW8WG0HDDgpMQtUkag", "n": 10, "min": 103, "year": 2022, "blurb": "يبني تطبيق الملاحظات المطلوب في المرحلة نفسها."},
+  bloc: {"title": "إدارة الحالة Bloc وCubit", "topic": "فلاتر", "ch": "Usama Elgendy", "chUrl": "https://www.youtube.com/@usamaaelgendy", "url": "https://www.youtube.com/playlist?list=PLV1fXIAyjeuZIxYTPiS90_SNGRLbzPtr0", "n": 15, "min": 285, "year": 2025, "blurb": "من مفهوم الحالة حتى طلب API وحفظ الحالة."},
+  bloc2: {"title": "Flutter BLoC - عمر أحمد", "topic": "فلاتر", "ch": "Omar Ahmed", "chUrl": "https://www.youtube.com/@OmarAhmedx14", "url": "https://www.youtube.com/playlist?list=PLwWuxCLlF_ufA0GYYjlx_R4smekKH_AuB", "n": 14, "min": 379, "year": 2021, "blurb": "بديل بشرح أطول لكل درس."},
+  dio: {"title": "التعامل مع API في Flutter (Dio)", "topic": "فلاتر", "ch": "Happy Tech", "chUrl": "https://www.youtube.com/@HappyTech.", "url": "https://www.youtube.com/playlist?list=PLW3uJGWFOnbEw2PfOLoBV8msehVZtIWFz", "n": 10, "min": 116, "year": 2024, "blurb": "طلبات وأخطاء وتوكن ورفع صورة وملف شخصي."},
+  ftest: {"title": "اختبار تطبيقات Flutter", "topic": "فلاتر", "ch": "Mahmoud Abu Al-hija'a", "chUrl": "https://www.youtube.com/@mahmoud_codes", "url": "https://www.youtube.com/playlist?list=PL-L-jahEiKQGaC8RZ9oSqoUfdxPM-hJXW", "n": 20, "min": 146, "year": 2024, "blurb": "اختبارات الوحدة ثم الواجهة ثم التكامل."},
+  clean: {"title": "Clean Architecture في Flutter", "topic": "فلاتر", "ch": "Rabee Omran", "chUrl": "https://www.youtube.com/@RabeeOmran", "url": "https://www.youtube.com/playlist?list=PLwJ4sQ79Ehm69Bmed-XrRCc-_H1R3nWhd", "n": 18, "min": 264, "year": 2022, "blurb": "اختياري: بعد أن ينجح تطبيق المالية معك."},
+  sql: {"title": "SQL وMySQL من الصفر", "topic": "قواعد بيانات", "ch": "Wael abo hamza", "chUrl": "https://www.youtube.com/@WaelabohamzaFlutter", "url": "https://www.youtube.com/playlist?list=PL93xoMrxRJIuicqcd1UpFUYMfWKGp7JmI", "n": 33, "min": 222, "year": 2021, "blurb": "استعلامات وقيود وعلاقات وJOIN بدروس قصيرة."},
+  erd: {"title": "قواعد البيانات ورسم ERD", "topic": "قواعد بيانات", "ch": "EraaSoft", "chUrl": "https://www.youtube.com/@eraasoft", "url": "https://www.youtube.com/playlist?list=PLe_UJpVeP8qCHeTPVPc2gQXuQr7AniUbn", "n": 48, "min": 327, "year": 2023, "blurb": "الدروس 9 إلى 15 مخصصة لرسم ERD مع تطبيق."},
+  norm: {"title": "تطبيع قواعد البيانات", "topic": "قواعد بيانات", "ch": "Dr. Aya Nasser - د. آية ناصر", "chUrl": "https://www.youtube.com/@ayanasser-1576", "url": "https://www.youtube.com/watch?v=k3ZGhM7Y_Vg", "n": 1, "min": 23, "year": 2020, "blurb": "1NF و2NF و3NF في فيديو واحد."},
+  idx: {"title": "الفهارس Database Indexes", "topic": "قواعد بيانات", "ch": "Metigator", "chUrl": "https://www.youtube.com/@Metigator", "url": "https://www.youtube.com/watch?v=F3jRzYhjW7k", "n": 1, "min": 53, "year": 2021, "blurb": "متى يفيد الفهرس ومتى يضر. الأمثلة على SQL Server."},
+  dbth: {"title": "أساسيات قواعد البيانات - الدسوقي", "topic": "قواعد بيانات", "ch": "محمد الدسوقى (Mohamed El Desouki)", "chUrl": "https://www.youtube.com/@DesoukiEgypt", "url": "https://www.youtube.com/playlist?list=PL37D52B7714788190", "n": 40, "min": 917, "year": 2013, "blurb": "مقرر جامعي نظري لمن يريد العمق."},
+  nodepg: {"title": "Node وExpress مع PostgreSQL", "topic": "باك إند", "ch": "الراشد للبرمجة - حمزة راشد HR", "chUrl": "https://www.youtube.com/@alrashed-hr-pro", "url": "https://www.youtube.com/playlist?list=PLpSOK_rijUlnoSM5bIlfmuKa3H7XaqAyF", "n": 17, "min": 142, "year": 2022, "blurb": "مدخل قصير يطابق قاعدة SQL في هذه الخطة."},
+  node: {"title": "Node.js API كامل", "topic": "باك إند", "ch": "Youssef Abbas", "chUrl": "https://www.youtube.com/@YoussefAbbasDev", "url": "https://www.youtube.com/playlist?list=PL5gCk5NdNx586mk_JOhe30dd59IgrFG_U", "n": 46, "min": 490, "year": 2022, "blurb": "المرجع الأساسي. يستخدم MongoDB، فطبّق أنت الفكرة على SQL."},
+  seq: {"title": "Sequelize: ربط Node بقاعدة SQL", "topic": "باك إند", "ch": "Algorithm Academy", "chUrl": "https://www.youtube.com/@algorithmAcademy", "url": "https://www.youtube.com/playlist?list=PLfDx4cQoUNObHX28K6FS38LkB2CPLGGfx", "n": 15, "min": 62, "year": 2020, "blurb": "مبني على الإصدار 5، فراجع التوثيق الحالي عند الاختلاف."},
+  idxapi: {"title": "بناء API متجر كامل", "topic": "باك إند", "ch": "Index Academy - اتعلم برمجة بالعربي", "chUrl": "https://www.youtube.com/@indexacademyofficial", "url": "https://www.youtube.com/playlist?list=PLDQ11FgmbqQNFuGQTKbAIGEyOKWUGBs6i", "n": 84, "min": 629, "year": 2022, "blurb": "بديل أكبر: تصفية وترتيب وبحث. يستخدم MongoDB."},
+  jwt: {"title": "ما هو JWT", "topic": "باك إند", "ch": "أكاديمية ترميز", "chUrl": "https://www.youtube.com/@tarmeez", "url": "https://www.youtube.com/watch?v=1O3L1hzfRQc", "n": 1, "min": 11, "year": 2024, "blurb": "المفهوم قبل كتابة كود الدخول."},
+  refresh: {"title": "Access Token وRefresh Token", "topic": "باك إند", "ch": "Nageeb Darwish", "chUrl": "https://www.youtube.com/@nageebdarwish", "url": "https://www.youtube.com/watch?v=5lXLIZMhf5Y", "n": 1, "min": 8, "year": 2023, "blurb": "الفرق بينهما ولماذا نحتاج الاثنين."},
+  auth: {"title": "المصادقة والصلاحيات في Node", "topic": "باك إند", "ch": "Index Academy - اتعلم برمجة بالعربي", "chUrl": "https://www.youtube.com/@indexacademyofficial", "url": "https://www.youtube.com/playlist?list=PLDQ11FgmbqQO6KEhqLzT_USha4ZysXY2C", "n": 33, "min": 321, "year": 2023, "blurb": "تسجيل ودخول وحماية مسارات وأدوار واستعادة كلمة مرور."},
+  sec: {"title": "أمان Node.js", "topic": "باك إند", "ch": "Index Academy - اتعلم برمجة بالعربي", "chUrl": "https://www.youtube.com/@indexacademyofficial", "url": "https://www.youtube.com/playlist?list=PLDQ11FgmbqQPrKbYxpihyFux9SnNOgEJL", "n": 9, "min": 79, "year": 2023, "blurb": "حد الطلبات وتنقية المدخلات وحجم الطلب."},
+  jest: {"title": "اختبار الكود بـ Jest", "topic": "باك إند", "ch": "Elzero Web School", "chUrl": "https://www.youtube.com/@ElzeroWebSchool", "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAwSrfBPERTnCmWAbcMAwG9O", "n": 20, "min": 135, "year": 2020, "blurb": "أساس الاختبارات قبل اختبار مسارات الـAPI."},
+  adv: {"title": "مواضيع Node.js متقدمة", "topic": "باك إند", "ch": "تخاريف مبرمج", "chUrl": "https://www.youtube.com/@Ta5ref_Mobarmg", "url": "https://www.youtube.com/playlist?list=PLkzDzmo9y3VETa2XvIch29djB47v4zJQS", "n": 43, "min": 834, "year": 2022, "blurb": "للاستزادة بعد أن يعمل مشروعك."},
+  fauth: {"title": "التوكن وتجديده في Flutter مع Dio", "topic": "فلاتر", "ch": "Ahmed Elsapagh", "chUrl": "https://www.youtube.com/@ahmed-elsapagh", "url": "https://www.youtube.com/watch?v=T9oRBZmszE4", "n": 1, "min": 48, "year": 2025, "blurb": "Access وRefresh وInterceptor في درس واحد."},
+  page: {"title": "ترقيم الصفحات في Flutter", "topic": "فلاتر", "ch": "Usama Elgendy", "chUrl": "https://www.youtube.com/@usamaaelgendy", "url": "https://www.youtube.com/playlist?list=PLV1fXIAyjeuZmX4JBt98vBoVgWNxOcGsg", "n": 7, "min": 97, "year": 2026, "blurb": "تحميل المزيد عند السحب، مع شرح الجهتين."},
+  shop: {"title": "تطبيق متجر Flutter مع لوحة مشرف", "topic": "فلاتر", "ch": "ثروت سامي", "chUrl": "https://www.youtube.com/@tharwatsamy", "url": "https://www.youtube.com/playlist?list=PLGVaNq6mHinganSLulR1_v8I0sqSR5tu4", "n": 23, "min": 431, "year": 2020, "blurb": "يستخدم Firebase. استفد من الواجهة وفكرة المشرف."},
+  render: {"title": "نشر Node.js على Render", "topic": "نشر", "ch": "Courses 4 Arab || اتعلم فى ساعة", "chUrl": "https://www.youtube.com/@elrayek", "url": "https://www.youtube.com/watch?v=Wh8LFBThuW8", "n": 1, "min": 10, "year": 2023, "blurb": "أسرع طريق لرابط عام. راجع شروط الخطة المجانية الحالية."},
+  vps: {"title": "نشر تطبيق على VPS باستخدام Docker", "topic": "نشر", "ch": "Yehia Tech يحيى تك", "chUrl": "https://www.youtube.com/@yehiatech", "url": "https://www.youtube.com/watch?v=C7aooGtKq8Y", "n": 1, "min": 55, "year": 2025, "blurb": "النشر الاحترافي على خادمك الخاص."},
+  pages: {"title": "نشر الموقع على GitHub Pages", "topic": "نشر", "ch": "Mahmoud Reda (Reda Tech)", "chUrl": "https://www.youtube.com/@redatech0", "url": "https://www.youtube.com/watch?v=RpzZ9VY7f5k", "n": 1, "min": 4, "year": 2024, "blurb": "لصفحتك الشخصية ومشاريع الواجهة."},
+  docker: {"title": "Docker عملي", "topic": "نشر", "ch": "Tresmerge", "chUrl": "https://www.youtube.com/@tresmerge", "url": "https://www.youtube.com/playlist?list=PLzNfs-3kBUJnY7Cy1XovLaAkgfjim05RR", "n": 28, "min": 514, "year": 2022, "blurb": "اختياري: ابدأ به قبل درس النشر على VPS."},
+  play1: {"title": "رفع Flutter على Google Play - الجزء 1", "topic": "نشر", "ch": "Abdallh Mostafa", "chUrl": "https://www.youtube.com/@abdallh-mostafa-elrabiey", "url": "https://www.youtube.com/watch?v=ze-r7ZCFgdM", "n": 1, "min": 44, "year": 2026, "blurb": "شرح 2026 لتجهيز التطبيق ورفعه."},
+  play2: {"title": "رفع Flutter على Google Play - الجزء 2", "topic": "نشر", "ch": "Abdallh Mostafa", "chUrl": "https://www.youtube.com/@abdallh-mostafa-elrabiey", "url": "https://www.youtube.com/watch?v=CzWfymFinAY", "n": 1, "min": 25, "year": 2026, "blurb": "تكملة الرفع."},
+  readme: {"title": "كتابة ملف README", "topic": "أدوات", "ch": "Eng Mohamed Elsayed", "chUrl": "https://www.youtube.com/@EngMohamedAlsayed", "url": "https://www.youtube.com/watch?v=evz1LqEomTE", "n": 1, "min": 12, "year": 2022, "blurb": "كيف تكتب وصفاً مفهوماً للمستودع."},
+  ghorg: {"title": "تنظيم حساب GitHub", "topic": "أدوات", "ch": "اتعلم ببساطة", "chUrl": "https://www.youtube.com/@Learn_Simply", "url": "https://www.youtube.com/watch?v=dqvQ532l2ik", "n": 1, "min": 17, "year": 2025, "blurb": "ترتيب المستودعات ليقرأها صاحب العمل بسهولة."}
+};
+
+// watch[رقم الأسبوع - 1]: ماذا تشاهد، ومن أي درس إلى أي درس. v هو فيديو البداية داخل القائمة.
+const watch = [
+  [{"c": "pre", "min": 78, "v": "aK46A6jQ1RM"}, {"c": "cli", "min": 68, "v": "JVs2Ywy7wGQ"}, {"c": "cpp", "min": 361, "from": 1, "to": 37, "v": "XDuWyYxksXU"}],
+  [{"c": "cpp", "min": 190, "from": 38, "to": 61, "v": "NWP1cTeDFVY"}, {"c": "oop", "min": 71, "from": 1, "to": 4, "v": "fK2lLVqc8UY"}, {"c": "git", "min": 100, "from": 1, "to": 12, "v": "ACOiGZoqC8w"}],
+  [{"c": "html", "min": 253, "v": "6QAELgirvjs"}],
+  [{"c": "css", "min": 400, "from": 1, "to": 53, "v": "X1ulCwyhCVM"}],
+  [{"c": "css", "min": 289, "from": 54, "to": 88, "v": "2v9ZhqX6YOk"}, {"c": "tpl1", "min": 120, "v": "MBq8ZFEIIaQ"}],
+  [{"c": "js", "min": 484, "from": 1, "to": 78, "v": "GM6dQBmc-Xg"}],
+  [{"c": "js", "min": 155, "from": 79, "to": 101, "v": "9dkSSPWu_qY"}, {"c": "crud", "min": 136, "v": "qz5elnjrnDk"}],
+  [{"c": "js", "min": 119, "from": 169, "to": 188, "v": "VA_AROETZ58"}],
+  [{"c": "js", "min": 210, "from": 102, "to": 133, "v": "KxhIRUjcdxQ"}, {"c": "js", "min": 9, "from": 167, "to": 168, "v": "3NZEb3uPLtM"}],
+  [{"c": "net", "min": 11}, {"c": "dns", "min": 9}, {"c": "http", "min": 51}, {"c": "dev", "min": 23}, {"c": "rest", "min": 12}, {"c": "cors", "min": 18}, {"c": "post", "min": 45, "v": "yVhnLWixxQ4"}],
+  [{"c": "dart", "min": 221, "from": 1, "to": 25, "v": "6bSP4vazmyw"}, {"c": "dart", "min": 254, "from": 26, "to": 50, "v": "XtzoJP6KYFw"}, {"c": "dart", "min": 31, "from": 56, "to": 57, "v": "jbqhkQ_PlrU"}],
+  [{"c": "dart", "min": 62, "from": 51, "to": 55, "v": "CdbGBE3yphM"}, {"c": "dart", "min": 231, "from": 58, "to": 76, "v": "uuRUl_eo5Hg"}],
+  [{"c": "fl", "min": 178, "from": 1, "to": 17, "v": "6bSP4vazmyw"}],
+  [{"c": "fl", "min": 241, "from": 18, "to": 41, "v": "THYHr3_e-Fo"}, {"c": "fl", "min": 8, "from": 61, "to": 61, "v": "Tv_8lSOnU1U"}],
+  [{"c": "fl", "min": 229, "from": 42, "to": 58, "v": "SvZbLihykhg"}],
+  [{"c": "fl", "min": 18, "from": 59, "to": 60, "v": "6xH2pXPbYbs"}, {"c": "sqf", "min": 103, "v": "k3GO5DRsggY"}],
+  [{"c": "bloc", "min": 165, "from": 1, "to": 9, "v": "vT82oWY3Gkk"}],
+  [{"c": "dio", "min": 68, "from": 1, "to": 5, "v": "fMfklcNECqA"}, {"c": "bloc", "min": 50, "from": 10, "to": 10, "v": "L1LRVFR14dQ"}],
+  [{"c": "bloc", "min": 43, "from": 11, "to": 13, "v": "GKmx3tlET5U"}, {"c": "ftest", "min": 70, "from": 1, "to": 10, "v": "l24AtFkTZeQ"}],
+  [{"c": "ftest", "min": 48, "from": 11, "to": 17, "v": "C_2nKbBzOG4"}],
+  [{"c": "sql", "min": 103, "from": 1, "to": 16, "v": "vfUMzsUqqb0"}, {"c": "sql", "min": 14, "from": 29, "to": 31, "v": "eiK7QflcrcE"}],
+  [{"c": "sql", "min": 69, "from": 17, "to": 25, "v": "gt-AN2l8QFo"}, {"c": "erd", "min": 70, "from": 9, "to": 15, "v": "cZVT0ZZ56Yw"}, {"c": "norm", "min": 23}, {"c": "idx", "min": 53}],
+  [{"c": "nodepg", "min": 46, "from": 1, "to": 9, "v": "Y70sPVHwI08"}, {"c": "node", "min": 38, "from": 1, "to": 4, "v": "CIYujbGpXZ8"}],
+  [{"c": "node", "min": 71, "from": 5, "to": 12, "v": "vWtkz4q4ieA"}, {"c": "node", "min": 25, "from": 22, "to": 24, "v": "7s-M0Ln03iU"}],
+  [{"c": "nodepg", "min": 77, "from": 12, "to": 17, "v": "6tCEYrBwr2E"}, {"c": "seq", "min": 62, "v": "sAFmMdOiPHY"}, {"c": "node", "min": 14, "from": 37, "to": 37, "v": "ccHBwA-FTuQ"}, {"c": "node", "min": 17, "from": 43, "to": 43, "v": "j9ibqDLmKZs"}],
+  [{"c": "node", "min": 16, "from": 35, "to": 35, "v": "XAsTgr0TEoY"}, {"c": "node", "min": 39, "from": 38, "to": 39, "v": "Ij8ZmGsvvRE"}, {"c": "node", "min": 6, "from": 45, "to": 45, "v": "zVzlDf1EAbk"}],
+  [{"c": "jwt", "min": 11}, {"c": "refresh", "min": 8}, {"c": "auth", "min": 123, "from": 9, "to": 19, "v": "YYHtHbJnVEU"}],
+  [{"c": "auth", "min": 23, "from": 21, "to": 23, "v": "4t3nwNHq7gY"}, {"c": "sec", "min": 79, "v": "s42qGDRdGdM"}],
+  [{"c": "jest", "min": 93, "from": 1, "to": 13, "v": "I5ba6jpRNh8"}, {"c": "auth", "min": 77, "from": 24, "to": 28, "v": "79H9zgtYbIM"}],
+  [{"c": "dio", "min": 11, "from": 6, "to": 6, "v": "8AGMrz183og"}, {"c": "fauth", "min": 48}],
+  [{"c": "page", "min": 90, "from": 1, "to": 6, "v": "dNvZ3QzZe4Y"}, {"c": "dio", "min": 37, "from": 7, "to": 10, "v": "_b_QLM2378g"}],
+  [{"c": "ftest", "min": 28, "from": 18, "to": 20, "v": "aZiefEqGAoI"}],
+  [{"c": "render", "min": 10}, {"c": "vps", "min": 55}, {"c": "pages", "min": 4}],
+  [{"c": "play1", "min": 44}, {"c": "play2", "min": 25}, {"c": "readme", "min": 12}, {"c": "ghorg", "min": 17}]
+];
+
+// بدائل كل مرحلة بالترتيب
+const alts = [["algo", "cs50"], ["tpl3"], ["jstar", "jsch"], [], ["dart2", "dartoop"], ["fl2"], ["bloc2", "clean"], ["erd", "dbth"], ["idxapi"], ["adv"], ["shop"], ["docker"]];
 
 const KEY = "roadmap_v2_";
 const state = { view: "path", phase: 0, topic: "الكل", query: "" };
@@ -863,6 +981,44 @@ function setTheme(theme) {
   document.getElementById("themeBtn").textContent = theme === "dark" ? "الوضع الفاتح" : "الوضع الداكن";
 }
 
+function duration(min) {
+  return min < 60 ? `${min} دقيقة` : `${(min / 60).toFixed(1)} ساعة`;
+}
+
+function link(url, text, cls = "") {
+  return `<a class="btn ${cls}" href="${url}" target="_blank" rel="noopener">${text}</a>`;
+}
+
+function lessons(c, w) {
+  if (c.n === 1) return "فيديو واحد";
+  if (!w.from) return `كل الدروس (${c.n})`;
+  return w.from === w.to ? `الدرس ${w.from}` : `الدروس ${w.from} إلى ${w.to}`;
+}
+
+function watchRow(w) {
+  const c = courses[w.c];
+  const isList = c.url.includes("list=");
+  const start = isList ? c.url.replace("playlist?", `watch?v=${w.v}&`) + `&index=${w.from || 1}` : c.url;
+  return `<div class="watch">
+    <div><b>${c.title}</b><span>${c.ch} · ${lessons(c, w)} · ${duration(w.min)}</span></div>
+    <div class="links">
+      ${link(start, isList && w.from > 1 ? `ابدأ من الدرس ${w.from}` : "شاهد", "primary")}
+      ${isList ? link(c.url, "قائمة التشغيل") : ""}
+      ${link(c.chUrl, "القناة")}
+    </div>
+  </div>`;
+}
+
+function courseCard(c) {
+  return `<article class="resource">
+    <div class="meta-row"><span class="chip">${c.topic}</span><span class="chip">${c.n === 1 ? "فيديو" : c.n + " درساً"}</span><span class="chip">${duration(c.min)}</span><span class="chip">${c.year}</span></div>
+    <b>${c.title}</b>
+    <span>${c.ch}</span>
+    <span>${c.blurb}</span>
+    <div class="links">${link(c.url, c.n === 1 ? "شاهد" : "قائمة التشغيل", "primary")}${link(c.chUrl, "القناة")}</div>
+  </article>`;
+}
+
 function renderNav() {
   const current = firstOpenPhase();
   document.getElementById("phaseNav").innerHTML = phases.map((p, i) => {
@@ -879,9 +1035,13 @@ function renderNav() {
 function renderPhase() {
   const p = phases[state.phase];
   const s = phaseStats(state.phase);
-  const weeks = p.weeks.map(w => `
+  const firstWeek = phases.slice(0, state.phase).reduce((n, x) => n + x.weeks.length, 0);
+  const weeks = p.weeks.map((w, i) => `
     <article class="week">
       <h3>${w.title}</h3>
+      <h4>شاهد (${duration(watch[firstWeek + i].reduce((n, x) => n + x.min, 0))})</h4>
+      ${watch[firstWeek + i].map(watchRow).join("")}
+      <h4>نفّذ</h4>
       <ol>${w.steps.map(step => `<li>${step}</li>`).join("")}</ol>
     </article>`).join("");
   const tasks = p.tasks.map((t, i) => `
@@ -910,7 +1070,9 @@ function renderPhase() {
     <div class="checkpoint">${p.checkpoint}</div>
     <h2 style="margin-top:22px">مهام الإنجاز</h2>
     <div class="tasks">${tasks}</div>
-    <h2 style="margin-top:22px">مصادر هذه المرحلة</h2>
+    ${alts[state.phase].length ? `<h2 style="margin-top:22px">بدائل وإضافات اختيارية</h2>
+    <div class="grid-2">${alts[state.phase].map(k => courseCard(courses[k])).join("")}</div>` : ""}
+    <h2 style="margin-top:22px">للقراءة والتدريب</h2>
     <div class="res-mini">${res}</div>
   `;
 }
@@ -930,23 +1092,24 @@ function renderProjects() {
 }
 
 function renderResources() {
-  const topics = ["الكل", ...new Set(resources.map(r => r.topic))];
+  const library = [...Object.values(courses), ...resources];
+  const topics = ["الكل", ...new Set(library.map(r => r.topic))];
   const q = state.query.trim();
-  const list = resources.filter(r => {
-    const hay = (r.title + " " + r.blurb + " " + r.type + " " + r.topic).toLowerCase();
+  const list = library.filter(r => {
+    const hay = [r.title, r.blurb, r.type, r.topic, r.ch].join(" ").toLowerCase();
     const topicOk = state.topic === "الكل" || r.topic === state.topic;
     const queryOk = !q || hay.includes(q.toLowerCase()) || (r.title + r.blurb).includes(q);
     return topicOk && queryOk;
   });
   document.getElementById("view-resources").innerHTML = `
     <h2>مكتبة المصادر</h2>
-    <p class="kicker">${resources.length} مصدراً. ابدأ بالعربي للفهم، ثم ارجع للتوثيق الرسمي قبل أي إطار عمل.</p>
+    <p class="kicker">${Object.keys(courses).length} كورساً وفيديو بالعربية، و${resources.length} مرجعاً للقراءة والتدريب. فُحصت الروابط في 25 ديسمبر 2026.</p>
     <input class="search" id="resSearch" value="${state.query}" placeholder="ابحث عن قناة، كتاب، أو موضوع">
     <div class="filters">
       ${topics.map(t => `<button class="chip ${t===state.topic?"on":""}" data-topic="${t}">${t}</button>`).join("")}
     </div>
     <div class="grid-2" id="resGrid">
-      ${list.length ? list.map(r => `
+      ${list.length ? list.map(r => r.chUrl ? courseCard(r) : `
         <a class="resource" href="${r.url}" target="_blank" rel="noopener">
           <div class="meta-row"><span class="chip">${r.topic}</span><span class="chip">${r.type}</span></div>
           <b>${r.title}</b>
@@ -963,9 +1126,10 @@ function renderMethod() {
         <h3>الأسبوع القياسي</h3>
         <ol>
           <li>5 أيام × 2 إلى 3 ساعات.</li>
-          <li>30% مشاهدة أو قراءة فقط.</li>
-          <li>60% كتابة كود بيدك.</li>
-          <li>10% مراجعة: ماذا أنجزت، ماذا علّق، ماذا غداً.</li>
+          <li>ثلث الوقت تقريباً مشاهدة. مدة فيديوهات كل أسبوع مكتوبة فوقه.</li>
+          <li>أكثر من نصف الوقت كتابة كود بيدك.</li>
+          <li>الأسابيع 1 و6 و11 فيديوهاتها أطول. سرّع العرض، أو خذ أياماً إضافية.</li>
+          <li>الباقي مراجعة: ماذا أنجزت، ماذا علّق، ماذا غداً.</li>
           <li>يوم واحد في الأسبوع لإغلاق مهمة واحدة كاملة لا لفتح دورة جديدة.</li>
         </ol>
       </article>
